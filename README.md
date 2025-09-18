@@ -54,7 +54,7 @@ Prevented loss of ~3814 tokens by rescuing them seconds after claim.
 
 Demonstrated expertise in blockchain automation, gas management, and low-level transaction engineering.
 
-📊 Key Features You Can Highlight
+📊 Key Features/Highlights
 
 Custom Transaction Builder: Constructed raw EIP-1559 transactions with precise nonce & gas fee control.
 
